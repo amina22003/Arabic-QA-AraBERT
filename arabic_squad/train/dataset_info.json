@@ -1,0 +1,58 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "arabic_s_qu_ad",
+  "dataset_size": 61880073,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/Mostafa3zazi/Arabic_SQuAD@17d5b9dafdaa266f17aedfaa0154fe56411cdb44/data/train-00000-of-00001-e848b708c6ef331a.parquet": {
+      "num_bytes": 10512179,
+      "checksum": null
+    }
+  },
+  "download_size": 10512179,
+  "features": {
+    "index": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "question": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "context": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "answer_start": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "c_id": {
+      "dtype": "int64",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 72392252,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 61880073,
+      "num_examples": 48344,
+      "dataset_name": "arabic_s_qu_ad"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

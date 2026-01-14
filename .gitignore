@@ -1,13 +1,4 @@
-# Virtual environment
-venv/
-
-# Data folders
-data/raw/
-data/processed/
-
-# Python cache
-__pycache__/
+data/
+arabert_qa_model/
 *.pyc
-
-# OS files
-.DS_Store
+__pycache__/
